@@ -1,0 +1,10 @@
+{
+  "users": [
+    { "id": 1, "username": "admin1", "password": "adminpass", "role": "admin" },
+    { "id": 2, "username": "emp1", "password": "emppass", "role": "employee" }
+  ],
+  "tasks": [
+    { "id": 101, "title": "Setup UI", "status": "To Do", "assignedTo": 2 },
+    { "id": 102, "title": "Design DB", "status": "Done", "assignedTo": 2 }
+  ]
+}
