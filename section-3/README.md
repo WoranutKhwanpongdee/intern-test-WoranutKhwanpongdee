@@ -1,6 +1,3 @@
-
-## 🌐 [ทดลองใช้งานจริง (Demo บน Netlify)](https://intern-test-woranutkpd.netlify.app/)
-
 # 📝 Simple Task Tracker
 
 แอปพลิเคชัน Single Page Application (SPA) สำหรับจัดการและติดตามงาน (Task Tracking) ด้วย Vanilla JavaScript พร้อมระบบ Role-based Routing ระหว่าง Admin และ Employee
